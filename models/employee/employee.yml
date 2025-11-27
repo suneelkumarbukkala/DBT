@@ -1,0 +1,13 @@
+
+version: 2
+
+models:
+  - name: Employee
+    columns:
+      - name: Employee_ID
+        tests:
+          - unique
+
+      - name: Employee_Name
+        tests:
+          - not_null
